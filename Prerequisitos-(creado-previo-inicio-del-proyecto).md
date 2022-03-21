@@ -26,4 +26,8 @@
 
 1. Python >= 3.8 (No se testeara la compatibilidad con versiones menores)
 2. 
+
+## Python:
+1. Acá se incluiran las librerias necesarias para que el programa funcione correctamente, de igual forma cuando el programa pase la fase Alpha se publicará un .exe con todo lo necesario para que el programa funcione correctamente
+
 > Este programa en una fase inicial **SOLO SERÁ TESTEADO EN WINDOWS 10** y en un futuro en Ubuntu
