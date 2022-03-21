@@ -1,1 +1,1 @@
-Welcome to the IWG_1 wiki!
+Este es el inicio del blog creado para el proyeto de introducción a la ingeniería.
