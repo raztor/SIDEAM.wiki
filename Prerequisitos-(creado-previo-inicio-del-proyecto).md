@@ -19,3 +19,11 @@
    * ventilador para carcasa Raspberry Pi
    * disipador de calor Raspberry Pi
    * Sirena o en su defecto un parlante con conector jack 3.5mm y modulo controlador de audio
+3. ESP32:
+   * Placa ESP32
+   * Modulo Camara AI-Thinker
+## Software:
+
+1. Python >= 3.8 (No se testeara la compatibilidad con versiones menores)
+2. 
+> Este programa en una fase inicial **SOLO SERÁ TESTEADO EN WINDOWS 10** y en un futuro en Ubuntu
