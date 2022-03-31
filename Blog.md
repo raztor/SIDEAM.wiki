@@ -68,6 +68,7 @@ Y nos quedaron cosas pendientes relacionadas:
 * Instalar ventilador.
 * Configurar DDNS.
 * Configurar FTP.
+* Instalar KIOSK.[ᵘʳˡ](https://reelyactive.github.io/diy/pi-kiosk/)
 * Otros.
 
 ***
