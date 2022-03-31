@@ -13,11 +13,56 @@ Y tuvimos algunos problemas que quedan por arreglar:
 
 * Al rotar la pantalla se [descalibro el touch](https://github.com/goodtft/LCD-show/wiki/How-to-calibrate-the-touch-screen)
 * Tenemos problemas con ver las redes wifi desde el administrador de redes.
-* Error. Libcam no encuentra ninguna camara conectada, por determinar si es error de la camara o del raspberry.
+![image](https://user-images.githubusercontent.com/71042858/161095860-cb8ad1b4-e9d3-4e38-98bf-9ca775094dc1.png)
+
+```bash
+$ ifconfig
+eth0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        ether xx:xx:xx:xx:xx:xx  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 65  bytes 7517 (7.3 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 65  bytes 7517 (7.3 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlan0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.100.104  netmask 255.255.255.0  broadcast 192.168.100.255
+        inet6 xxxx:xxxx:xxxx:xxxx:xxxx:xxxx   prefixlen 64  scopeid 0x20<link>
+        ether xx:xx:xx:xx:xx:xx  txqueuelen 1000  (Ethernet)
+        RX packets 3284  bytes 276910 (270.4 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 4083  bytes 3378609 (3.2 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+```
+
+* Error. Libcam no encuentra ninguna camara conectada, por determinar si es error de la camara o del raspberry.[ᵘʳˡ](https://www.raspberrypi.com/documentation/accessories/camera.html)
+```bash
+Preview window unavailable
+INFO Camera camera_manager.cpp:293 libcamera v0.0.0+3424-e68e0f1e
+ERROR MediaDevice media_device.cpp:479 /dev/media2[]: Failed to open media device at /dev/media2: Permission denied
+INFO DeviceEnumerator device_enumerator.cpp:218 Unable to populate media device /dev/media2 (Permission denied), skipping
+WARN DeviceEnumerator device_enumerator_udev.cpp:173 Failed to add device for '/sys/devices/platform/soc/fe00b840.mailbox/bcm2835-codec/media2', skipping
+ERROR MediaDevice media_device.cpp:479 /dev/media0[]: Failed to open media device at /dev/media0: Permission denied
+INFO DeviceEnumerator device_enumerator.cpp:218 Unable to populate media device /dev/media0 (Permission denied), skipping
+WARN DeviceEnumerator device_enumerator_udev.cpp:173 Failed to add device for '/sys/devices/platform/soc/fe00b840.mailbox/bcm2835-isp/media0', skipping
+ERROR MediaDevice media_device.cpp:479 /dev/media1[]: Failed to open media device at /dev/media1: Permission denied
+INFO DeviceEnumerator device_enumerator.cpp:218 Unable to populate media device /dev/media1 (Permission denied), skipping
+WARN DeviceEnumerator device_enumerator_udev.cpp:173 Failed to add device for '/sys/devices/platform/soc/fe00b840.mailbox/bcm2835-isp/media1', skipping
+ERROR: *** no cameras available ***
+```
 
 Y nos quedaron cosas pendientes relacionadas:
 
-* Instalar la camara.
+* Instalar la camara.[ᵘʳˡ](https://www.raspberrypi.com/documentation/accessories/camera.html)
 * Instalar ventilador.
 * Configurar DDNS.
 * Configurar FTP.
