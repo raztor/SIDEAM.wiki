@@ -13,6 +13,8 @@ Y tuvimos algunos problemas que quedan por arreglar:
 
 * Al rotar la pantalla se [descalibro el touch](https://github.com/goodtft/LCD-show/wiki/How-to-calibrate-the-touch-screen)
 * Tenemos problemas con ver las redes wifi desde el administrador de redes.
+
+
 ![image](https://user-images.githubusercontent.com/71042858/161095860-cb8ad1b4-e9d3-4e38-98bf-9ca775094dc1.png)
 
 ```bash
