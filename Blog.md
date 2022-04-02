@@ -8,6 +8,8 @@ Decidimos comenzar haciendo los siguientes avances:
 * Configuramos la pantalla LCD (rotación 180º).[ᵘʳˡ](https://github.com/goodtft/LCD-show/wiki)
 * Configuramos el servidor tightVNC y OpenSSH.
 * Configuración de perfiles.
+* Configuración de UFW
+* Bloqueo del perfil por defecto de "pi"
 
 Y tuvimos algunos problemas que quedan por arreglar:
 
