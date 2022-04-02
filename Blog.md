@@ -76,7 +76,18 @@ Y nos quedaron cosas pendientes relacionadas:
 ***
 
 ## Semana 2 (4 Abril)
+Al comenzar a configurar el segundo Raspberry Pi nos topamos con un problema en la instalación, ya que se comenzó a actualizar y se crasheo en esta lo que provocó que se "brickeara" y tuvimos que reinstalar todo. A pesar de esto todo funciona bien sin contar la camara que aún no logramos hacer funcionar
 
+Avances:
+* Ensamblar el segundo raspberry Pi.
+* Configuramos el servidor tightVNC y OpenSSH.
+* Configuración de perfiles.
+* Configuración de UFW
+* Bloqueo del perfil por defecto de "pi"
+
+Y tuvimos algunos problemas que quedan por arreglar:
+
+* Cámara
 
 ***
 ## Semana 3 (11 Abril)
