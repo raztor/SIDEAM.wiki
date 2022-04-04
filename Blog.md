@@ -84,7 +84,7 @@ Avances:
 * Configuración de perfiles.
 * Configuración de UFW
 * Bloqueo del perfil por defecto de "pi"
-
++ Configuración de DDNS para tener acceso remoto
 Y tuvimos algunos problemas que quedan por arreglar:
 
 * Cámara
