@@ -91,6 +91,12 @@ Y tuvimos algunos problemas que quedan por arreglar:
 * Cámara
 
 ***
+
+Debido a un Problema de incompatibilidad entre Debian 11 y diversas funciones de arduino tuvimos que formatear todos los RPI y comenzar desde 0 instalando Raspbian versión debian 10, esto corrigió el problema de visibilidad de las redes inalambricas, la cámara, entre otros.
+
+Actualmente esta todo lo anterior publicado instalado y comenzaremos a configurar los nodos de Kubernetes para trabajar entre dos RPI's, un VPS y un tercer RPI como camara que estará en una red distinta a los nodos funcionando a través de WIFI.
+
+***
 ## Semana 3 (11 Abril)
 
 hytfrfrtvt6
