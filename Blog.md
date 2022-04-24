@@ -101,3 +101,11 @@ Actualmente esta todo lo anterior publicado instalado y comenzaremos a configura
 
 Debido a los certámenes la semana 3 no fue tan productiva como esperábamos, comenzamos con la instalación y configuración de Docker y Kubernetes en los nodos, comenzamos la instalación de Ubuntu Server en el nodo externo (sideam-gama no será un RPI) el cual será un VPS con mayor potencia y comenzamos a investigar sobre PostMan y como crear una API para comunicar sideam-cam (RPI encargado de capturar y envíar la imagen al cluster de procesamiento (sideam-cluster) el cual se compone por 2 nodos RPI y un VPS (sidea-alpha, sideam-beta y sideam-gama).
 Esperamos poder avanzar más la semana próxima.
+
+***
+## Semana 4 (18 Abril)
+
+Comenzamos con la investigación del funcionamiento de opencv e hicimos un programa rápido de detección de caras e iniciamos el proceso de programación del código para crear el archivo cascade trabajando con formato haar.
+
+![Captura de pantalla 2022-04-24 153702](https://user-images.githubusercontent.com/71042858/164993506-8b4f93e2-c753-4732-8bb3-49c3cde51200.png)
+
