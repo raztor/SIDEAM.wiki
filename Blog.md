@@ -99,7 +99,7 @@ Actualmente esta todo lo anterior publicado instalado y comenzaremos a configura
 ***
 ## Semana 3 (11 Abril)
 
-Debido a los certámenes la semana 3 no fue tan productiva como esperábamos, comenzamos con la instalación y configuración de Docker y Kubernetes en los nodos, comenzamos la instalación de Ubuntu Server en el nodo externo (sideam-gama no será un RPI) el cual será un VPS con mayor potencia y comenzamos a investigar sobre PostMan y como crear una API para comunicar sideam-cam (RPI encargado de capturar y envíar la imagen al cluster de procesamiento (sideam-cluster) el cual se compone por 2 nodos RPI y un VPS (sidea-alpha, sideam-beta y sideam-gama).
+Debido a los certámenes la semana 3 no fue tan productiva como esperábamos, comenzamos con la instalación y configuración de Docker y Kubernetes en los nodos, comenzamos la instalación de Ubuntu Server en el nodo externo (sideam-gama no será un RPI) el cual será un VPS con mayor potencia y comenzamos a investigar sobre PostMan y como crear una API para comunicar sideam-cam (RPI encargado de capturar y enviar la imagen al cluster de procesamiento (sideam-cluster) el cual se compone por 2 nodos RPI y un VPS en proxmox (sidea-alpha, sideam-beta y sideam-gama).
 Esperamos poder avanzar más la semana próxima.
 
 ***
@@ -108,4 +108,24 @@ Esperamos poder avanzar más la semana próxima.
 Comenzamos con la investigación del funcionamiento de opencv e hicimos un programa rápido de detección de caras e iniciamos el proceso de programación del código para crear el archivo cascade trabajando con formato haar.
 
 ![Captura de pantalla 2022-04-24 153702](https://user-images.githubusercontent.com/71042858/164993506-8b4f93e2-c753-4732-8bb3-49c3cde51200.png)
+
+***
+## Semana 4 (25 Abril)
+
+Esta semana fue una de las más aprovechadas, cambiamos de plataforma desde OpenCV a Pytorch con YOLOV.5, y comenzamos a usar la plataforma [RoboFlow](https://app.roboflow.com) para manejar los datasets de imágenes, actualmente tenemos un Demo de como funciona el modelo IA después de un día de entreno con nuestro dataset y funciona considerablemente bien y rápido para la cantidad de tiempo que entrenó, aun así llegamos a la conclusión de que necesitamos mayor cantidad de muestras.
+
+Avances:
+* Demo modelo IA.
+* Creación dataset V.1.
+* Creación presentación avance 1.
+* comienzo configuración cluster kubernetes en los RPI.
+* Inicio diseño de la red en donde funcionarán los clusters, con su respectivo router, Vlan y switch.
+
+Y tuvimos algunos problemas que quedan por arreglar:
+
+* Necesitamos mayor cantidad de muestras para mejorar la precisión del dataset.
+* Error al enrutar la conexión desde el router principal hasta el router encargado del cluster (192.168.100.20 (no hay ruta pasado 192.168.100.1 >> 192.168.100.1 (router ISP Huawei, a pesar de que no haya ruta desde dispositivo 1 pasando por router ISP el router ISP como tal logra tener ruta hasta router Cisco) >> 192.168.100.70 (router Cisco 2901) >> 10.0.10.0/24 (donde las direcciones asignadas a SIDEAM van del 10.0.10.5 hasta 10.0.10.60 (ESTO ES AUNQUE EL ENRUTAMIENTO DESDE EL ROUTER CISCO HASTA LA RED LAN DE 192.168.100.1 Y WAN FUNCIONAN CORRECTAMENTE  10.0.10.50 >> 10.0.10.1 >> 192.168.100.1 >> WAN/LAN(192.168.100.0/24).
+
+
+
 
