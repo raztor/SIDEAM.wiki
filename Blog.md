@@ -126,6 +126,11 @@ Y tuvimos algunos problemas que quedan por arreglar:
 * Necesitamos mayor cantidad de muestras para mejorar la precisión del dataset.
 * Error al enrutar la conexión desde el router principal hasta el router encargado del cluster (192.168.100.20 (no hay ruta pasado 192.168.100.1 >> 192.168.100.1 (router ISP Huawei, a pesar de que no haya ruta desde dispositivo 1 pasando por router ISP el router ISP como tal logra tener ruta hasta router Cisco) >> 192.168.100.70 (router Cisco 2901) >> 10.0.10.0/24 (donde las direcciones asignadas a SIDEAM van del 10.0.10.5 hasta 10.0.10.60 (ESTO ES AUNQUE EL ENRUTAMIENTO DESDE EL ROUTER CISCO HASTA LA RED LAN DE 192.168.100.1 Y WAN FUNCIONAN CORRECTAMENTE  10.0.10.50 >> 10.0.10.1 >> 192.168.100.1 >> WAN/LAN(192.168.100.0/24).
 
+***
+## Semana 4 (25 Abril)
+
+Esta semana nos enfocamos en terminar la presentación del avance 1, programar un script ([SIDEAM_Trainer](https://github.com/Raztorr/SIDEAM_Trainer)) para instalar automáticamente Yolov5 junto a todos los componentes para poder auto iniciar el programa en el laboratorio y comenzamos a entrenar el modelo con el dataset v.1 en 4 nodos para tener redundancia en caso de que se desconecte alguno y tenemos un tiempo estimado de que el entrenamiento finalizara la semana del 6 de junio.
+Además pudimos arreglar los problemas con la red aunque nos falta una pequeño ajuste de subnetting.
 
 
 
