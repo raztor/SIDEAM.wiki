@@ -110,7 +110,7 @@ Comenzamos con la investigación del funcionamiento de opencv e hicimos un progr
 ![Captura de pantalla 2022-04-24 153702](https://user-images.githubusercontent.com/71042858/164993506-8b4f93e2-c753-4732-8bb3-49c3cde51200.png)
 
 ***
-## Semana 4 (25 Abril)
+## Semana 5 (25 Abril)
 
 Esta semana fue una de las más aprovechadas, cambiamos de plataforma desde OpenCV a Pytorch con YOLOV.5, y comenzamos a usar la plataforma [RoboFlow](https://app.roboflow.com) para manejar los datasets de imágenes, actualmente tenemos un Demo de como funciona el modelo IA después de un día de entreno con nuestro dataset y funciona considerablemente bien y rápido para la cantidad de tiempo que entrenó, aun así llegamos a la conclusión de que necesitamos mayor cantidad de muestras.
 
@@ -127,18 +127,18 @@ Y tuvimos algunos problemas que quedan por arreglar:
 * Error al enrutar la conexión desde el router principal hasta el router encargado del cluster (192.168.100.20 (no hay ruta pasado 192.168.100.1 >> 192.168.100.1 (router ISP Huawei, a pesar de que no haya ruta desde dispositivo 1 pasando por router ISP el router ISP como tal logra tener ruta hasta router Cisco) >> 192.168.100.70 (router Cisco 2901) >> 10.0.10.0/24 (donde las direcciones asignadas a SIDEAM van del 10.0.10.5 hasta 10.0.10.60 (ESTO ES AUNQUE EL ENRUTAMIENTO DESDE EL ROUTER CISCO HASTA LA RED LAN DE 192.168.100.1 Y WAN FUNCIONAN CORRECTAMENTE  10.0.10.50 >> 10.0.10.1 >> 192.168.100.1 >> WAN/LAN(192.168.100.0/24).
 
 ***
-## Semana 4 (25 Abril)
+## Semana 6 (25 Abril)
 
 Esta semana nos enfocamos en terminar la presentación del avance 1, programar un script ([SIDEAM_Trainer](https://github.com/Raztorr/SIDEAM_Trainer)) para instalar automáticamente Yolov5 junto a todos los componentes para poder auto iniciar el programa en el laboratorio y comenzamos a entrenar el modelo con el dataset v.1 en 4 nodos para tener redundancia en caso de que se desconecte alguno y tenemos un tiempo estimado de que el entrenamiento finalizara la semana del 6 de junio.
 Además pudimos arreglar los problemas con la red aunque nos falta una pequeño ajuste de subnetting.
 
 ***
-## Semana 5 (02 Mayo)
+## Semana 7 (02 Mayo)
 
 Esta semana no hubo muchos avances, principalmente estamos esperando que el entrenamiento finalice y de momento hemos ido revisando las imágenes de debugging que va creando el entrenador.
 
 ***
-## Semana 6 (09 Mayo)
+## Semana 8 (09 Mayo)
 
 Esta semana nos enfocamos en investigar sobre apis y como comunicar el cluster con la cámara, además descartamos el uso del router cisco por problemas de enrutamiento del router principal.
 
