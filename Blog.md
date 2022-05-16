@@ -132,6 +132,16 @@ Y tuvimos algunos problemas que quedan por arreglar:
 Esta semana nos enfocamos en terminar la presentación del avance 1, programar un script ([SIDEAM_Trainer](https://github.com/Raztorr/SIDEAM_Trainer)) para instalar automáticamente Yolov5 junto a todos los componentes para poder auto iniciar el programa en el laboratorio y comenzamos a entrenar el modelo con el dataset v.1 en 4 nodos para tener redundancia en caso de que se desconecte alguno y tenemos un tiempo estimado de que el entrenamiento finalizara la semana del 6 de junio.
 Además pudimos arreglar los problemas con la red aunque nos falta una pequeño ajuste de subnetting.
 
+***
+## Semana 5 (02 Mayo)
+
+Esta semana no hubo muchos avances, principalmente estamos esperando que el entrenamiento finalice y de momento hemos ido revisando las imágenes de debugging que va creando el entrenador.
+
+***
+## Semana 6 (09 Mayo)
+
+Esta semana nos enfocamos en investigar sobre apis y como comunicar el cluster con la cámara, además descartamos el uso del router cisco por problemas de enrutamiento del router principal.
+
 
 
 
