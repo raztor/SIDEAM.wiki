@@ -142,6 +142,21 @@ Esta semana no hubo muchos avances, principalmente estamos esperando que el entr
 
 Esta semana nos enfocamos en investigar sobre apis y como comunicar el cluster con la cámara, además descartamos el uso del router cisco por problemas de enrutamiento del router principal.
 
+***
+## Semana 9 (16 Mayo)
+
+No pudimos avanzar mucho debido a la semana de receso pero perdimos la conexión con dos computadores encargados de entrenar el modelo.
+
+***
+## Semana 10 (23 Mayo)
+
+El equipo encargado de entrenar el modelo finalizó (SIDEAMV.1) y así conseguimos comenzar a probar la primera versión del modelo el cual fue sorprendentemente preciso, ya que casi no contiene falsos positivos pero hay muchos casos en los que no detecta armas, es por esto que vamos a recolectar mas imágenes para el dataset a pesar de que en principio ya podríamos seguir avanzando con el modelo actual.
+
+
+
+
+
+
 
 
 
