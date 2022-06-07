@@ -157,7 +157,9 @@ El computador encargado de entrenar el modelo finalizó (SIDEAMV.1) y así conse
 
 Finalizamos la creación de presentación de avance numero 2, comenzamos a planear y escribir el código de reconocimiento de objetos y estamos analizando si trabajar con pytorch, tensorflow o opencv y seguimos avanzando con la preparación del RPI encargado de la cámara (SIDEAM-cam).
 
+## Semana 12 (06 Junio)
 
+Presentamos el avance 2, logramos hacer funcionar el codigo de prueba y comenzamos con el desarrollo de SIDEAM-Launch, script Batch que instala todo lo necesario para usar SIDEAM en windows.
 
 
 
