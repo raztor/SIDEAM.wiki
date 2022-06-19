@@ -159,11 +159,11 @@ Finalizamos la creación de presentación de avance numero 2, comenzamos a plane
 
 ## Semana 12 (06 Junio)
 
-Presentamos el avance 2, logramos hacer funcionar el codigo de prueba y comenzamos con el desarrollo de SIDEAM-Launch, script Batch que instala todo lo necesario para usar SIDEAM en windows.
+Presentamos el avance 2, logramos hacer funcionar el código de prueba y comenzamos con el desarrollo de SIDEAM-Launch, script Batch que instala todo lo necesario para usar SIDEAM en windows.
 
+## Semana 13 (13 Junio)
 
-
-
+Continuamos desarrollando la integración de un modelo cliente-servidor para poder conectar y transmitir el video desde un raspberry pi a un servidor local o remoto que procese el video, esto lo pudimos hacer a través de imagezmq, además de lo ultimo pudimos continuar con las pruebas y llegamos a la conclusión que para la versión 2.0 del dataset este tendrá que ser seleccionado con mayor rigurosidad, ya que el modelo es muy bueno detectando armas en una mesa por ejemplo pero no tan bueno para casos en la vida real como un arma con fondos variables o armas desde distintas perspectivas y finalmente comenzamos a reescribir partes del código para poder optimizarlo y hacerlo mas crossplatform y fácil de usar.
 
 
 
