@@ -167,5 +167,6 @@ Presentamos el avance 2, logramos hacer funcionar el código de prueba y comenza
 
 Continuamos desarrollando la integración de un modelo cliente-servidor para poder conectar y transmitir el video desde un raspberry pi a un servidor local o remoto que procese el video, esto lo pudimos hacer a través de imagezmq, además de lo ultimo pudimos continuar con las pruebas y llegamos a la conclusión que para la versión 2.0 del dataset este tendrá que ser seleccionado con mayor rigurosidad, ya que el modelo es muy bueno detectando armas en una mesa por ejemplo pero no tan bueno para casos en la vida real como un arma con fondos variables o armas desde distintas perspectivas y finalmente comenzamos a reescribir partes del código para poder optimizarlo y hacerlo mas crossplatform y fácil de usar.
 
+![Muestra SIDEAM](https://user-images.githubusercontent.com/71042858/174464402-598604a3-e165-47c6-b6c8-5615b346792c.jpeg)
 
 
