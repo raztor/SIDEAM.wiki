@@ -169,4 +169,7 @@ Continuamos desarrollando la integración de un modelo cliente-servidor para pod
 
 ![Muestra SIDEAM](https://user-images.githubusercontent.com/71042858/174464402-598604a3-e165-47c6-b6c8-5615b346792c.jpeg)
 
+***
+## Semana 14 (20 Junio)
 
+Finalizamos la presentación de avance 3 y nos enfocamos en ir planeando el video y mejorar el código junto con la estructura del repositorio de GitHub
