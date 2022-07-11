@@ -173,3 +173,15 @@ Continuamos desarrollando la integración de un modelo cliente-servidor para pod
 ## Semana 14 (20 Junio)
 
 Finalizamos la presentación de avance 3 y nos enfocamos en ir planeando el video y mejorar el código junto con la estructura del repositorio de GitHub
+
+***
+## Semana 15 (27 Junio)
+
+Nos enfocamos en iniciar el video y a planificar la presentación final.
+
+***
+## Semana 16 (04 Julio)
+
+Finalizamos el video y continuamos con el código de auto instalación junto con mejorar el modelo de IA.
+
+[Trailer SIDEAM](https://youtu.be/snvUE_skXvQ)
