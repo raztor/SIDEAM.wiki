@@ -185,3 +185,8 @@ Nos enfocamos en iniciar el video y a planificar la presentación final.
 Finalizamos el video y continuamos con el código de auto instalación junto con mejorar el modelo de IA.
 
 [Trailer SIDEAM](https://youtu.be/snvUE_skXvQ)
+
+***
+## Semana 17 (11 Julio)
+
+Finalizamos el lanzamiento de la versión Alpha-1.0 arreglando el código y haciéndolo mas fácil de usar. Creamos la presentación y planeamos como continuar.
